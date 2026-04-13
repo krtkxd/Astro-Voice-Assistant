@@ -1,0 +1,37 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="astro_assistant",
+    version="1.0.0",
+    description="A fully-featured voice assistant with GUI, dark humour intro, wake-word, system features, and automation.",
+    author="VKMD",
+    author_email="Kartik.123428@stu.upes.ac.in",  
+  
+    packages=find_packages(),
+    include_package_data=True,
+    install_requires=[
+        "pyttsx3",
+        "SpeechRecognition",
+        "pyautogui",
+        "pyjokes",
+        "wikipedia",
+        "psutil",
+        "opencv-python",
+        "screen_brightness_control",
+        "pycaw",
+        "comtypes",
+        "tk",
+    ],
+    entry_points={
+        "console_scripts": [
+            "astro=astro_assistant:main",
+        ]
+    },
+    classifiers=[
+        "Programming Language :: Python :: 3",
+        "Operating System :: OS Independent",
+        "Natural Language :: English",
+        "Topic :: Utilities",
+    ],
+    python_requires=">=3.8",
+)

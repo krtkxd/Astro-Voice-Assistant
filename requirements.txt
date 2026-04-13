@@ -1,0 +1,22 @@
+pyttsx3~=2.90
+wikipedia~=1.4.0
+PyAutoGUI~=0.9.54
+SpeechRecognition~=3.10.4
+pyjokes==0.6.0
+
+# --- Core requirements (must have) ---
+pyttsx3
+SpeechRecognition
+pyautogui
+pyjokes
+wikipedia
+tk
+
+# --- Optional but recommended features ---
+psutil                      # For battery & system info
+opencv-python               # For camera snapshot
+screen_brightness_control   # For brightness control
+
+# --- Windows-only optional volume control ---
+pycaw
+comtypes

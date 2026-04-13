@@ -1,0 +1,90 @@
+
+ASTRO ASSISTANT - COMPLETE COMMAND LIST
+=======================================
+
+WAKE WORDS:
+- "hey astro"
+- "astro" by Kartik 
+
+CORE COMMANDS:
+--------------
+1. Time
+   - "what is the time"
+   - "tell me the time"
+
+2. Date
+   - "what is the date"
+   - "tell me today's date"
+
+3. Who Are You / Identity
+   - "who are you"
+   - "what is your name"
+   - "tell me about yourself"
+
+4. Battery Status
+   - "battery status"
+   - "check battery"
+
+5. System Info
+   - "system info"
+   - "system information"
+
+6. Wikipedia
+   - "wikipedia <topic>"
+
+7. Play Music (Local Folder)
+   - "play music"
+   - "play music <song name>"
+
+8. Screenshot
+   - "take a screenshot"
+   - "screenshot"
+
+9. Joke
+   - "tell me a joke"
+
+10. Open Websites
+    - "open youtube"
+    - "open google"
+
+11. Change Assistant Name
+    - "change your name"
+    - "rename yourself"
+
+12. Camera Snapshot
+    - "take photo"
+    - "camera"
+
+13. Notepad / Editor
+    - "open notepad"
+    - "open editor"
+
+14. Typing Automation
+    - "type text <your text>"
+
+15. Keyboard Keys
+    - "press <key>"
+    - "press keys <combination>"
+
+16. Volume Control
+    - "set volume to <number>"
+    - "volume <number>"
+
+17. Brightness Control
+    - "brightness <number>"
+
+18. Shutdown System
+    - "shutdown"
+
+19. Restart System
+    - "restart"
+
+20. Exit Assistant
+    - "exit"
+    - "quit"
+    - "go offline"
+
+FALLBACK:
+---------
+If Astro doesn't understand:
+- "I don't have a direct command for that. It will just say -Do you want me to search the web?"
